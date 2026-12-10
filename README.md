@@ -15,7 +15,6 @@ Built as an MSc Digital Forensics and Information Security assignment, Jain Univ
 parallel_speedup_simulator.py   The simulator (standard library + matplotlib)
 results/speedup_results.csv     Results from a 1-14 core run
 results/speedup_graphs.png      Speedup and efficiency graphs from that run
-docs/Technical_Report.docx      Full write-up
 ```
 
 ## How to run
@@ -57,4 +56,4 @@ With p = 0.80, the speedup can never pass 5x, however many cores you add.
 
 - The simulation matches Amdahl's Law exactly at 1, 2, 7 and 14 cores, the divisors of 14. In between it forms a staircase: from 7 to 13 cores the speedup stays at 3.18x, because the busiest core still has two tasks to run.
 - The real run peaked at 1.90x on 9 cores, against a theoretical 3.89x at 14. The Karp-Flatt metric puts the effective serial fraction at about 0.45-0.53 instead of the configured 0.20.
-- The likely causes are Windows process start-up, hyper-threads counted as cores, mixed performance and efficiency cores, and the laptop's shared power limit. The report goes through these in detail.
+- The likely causes are Windows process start-up, hyper-threads counted as cores, mixed performance and efficiency cores, and the laptop's shared power limit.
